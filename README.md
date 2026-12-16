@@ -10,7 +10,7 @@
 把本 repo 放進你的 agent skill 目錄（主檔 `SKILL.md` + `references/` 一起複製）：
 
 ```bash
-git clone <this-repo-url> multi-agent-governance
+git clone https://github.com/e7881129rain/multi-agent-governance
 cp -r multi-agent-governance <your-skills-dir>/
 ```
 
